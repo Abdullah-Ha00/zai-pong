@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bo7x1kqic3nws"]
+
+[ext_resource type="Texture2D" uid="uid://b3ruqd648f5m7" path="res://images/pong_stick.png" id="1_8afob"]
+[ext_resource type="Script" uid="uid://b0l6yrdx417l8" path="res://scenes/player/player.gd" id="1_dovo2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8afob"]
+size = Vector2(32.5, 128)
+
+[node name="Player" type="CharacterBody2D" unique_id=108689962]
+collision_mask = 12
+script = ExtResource("1_dovo2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=181679656]
+texture = ExtResource("1_8afob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=524104575]
+position = Vector2(-15.25, -1)
+shape = SubResource("RectangleShape2D_8afob")
