@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c6kuk3u5n2s33"]
+
+[ext_resource type="Texture2D" uid="uid://b3ruqd648f5m7" path="res://images/pong_stick.png" id="1_be6ib"]
+[ext_resource type="Script" uid="uid://1syv0jy5n2vv" path="res://scenes/ai/ai.gd" id="1_ioepr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ioepr"]
+size = Vector2(32, 127)
+
+[node name="Ai" type="CharacterBody2D" unique_id=597815232]
+collision_layer = 2
+collision_mask = 12
+script = ExtResource("1_ioepr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=300203111]
+texture = ExtResource("1_be6ib")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1269767072]
+position = Vector2(-16, 0)
+shape = SubResource("RectangleShape2D_ioepr")
